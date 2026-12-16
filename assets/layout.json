@@ -1,0 +1,55 @@
+{
+  "mode": "enterprise",
+  "spaces": {
+    "common": {
+      "level": "company",
+      "owner": "制度维护人"
+    },
+    "service": {
+      "level": "department",
+      "owner": "服务负责人"
+    },
+    "sales": {
+      "level": "department",
+      "owner": "销售负责人"
+    },
+    "launch": {
+      "level": "project",
+      "owner": "试点负责人"
+    },
+    "library": {
+      "level": "reference",
+      "owner": "资料专员"
+    }
+  },
+  "actors": {
+    "curator": {
+      "common": "review",
+      "service": "review",
+      "sales": "review",
+      "launch": "review",
+      "library": "review"
+    },
+    "staff": {
+      "common": "read"
+    },
+    "editor": {
+      "common": "read",
+      "service": "edit"
+    },
+    "lead": {
+      "common": "read",
+      "service": "review",
+      "launch": "edit",
+      "library": "read"
+    },
+    "rep": {
+      "common": "read",
+      "sales": "read"
+    },
+    "guest": {
+      "launch": "read"
+    },
+    "former": {}
+  }
+}

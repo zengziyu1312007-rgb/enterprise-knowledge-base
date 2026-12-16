@@ -1,0 +1,200 @@
+[
+  [
+    "common",
+    {
+      "id": "policy",
+      "topic": "first-reply",
+      "title": "一般工单首次回复标准",
+      "category": "metric",
+      "summary": "全公司一般工单首次回复标准为 8 个工作小时",
+      "body": "全公司一般工单首次回复标准为 8 个工作小时。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 C-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "制度编辑",
+      "owner": "制度维护人",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "所有适用部门的一般工单",
+      "basis": "从受理到首次人工回复，按工作时间计算",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "service",
+    {
+      "id": "reply",
+      "topic": "first-reply",
+      "title": "首次回复时限",
+      "category": "metric",
+      "summary": "上一版为 8 个工作小时",
+      "body": "上一版为 8 个工作小时。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 S-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "服务流程编辑",
+      "owner": "服务负责人",
+      "verified": "2026-10-01",
+      "effective": "2026-10-01",
+      "due": "2027-03-31",
+      "coverage": "服务小组新收到的一般工单",
+      "basis": "从工单进入工作队列到首次人工回复，按工作时间计算",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "service",
+    {
+      "id": "reply",
+      "topic": "first-reply",
+      "title": "首次回复时限",
+      "category": "metric",
+      "summary": "服务小组内部目标为 4 个工作小时",
+      "body": "只算首次人工回复。排队、自动消息不计为人工回复。到期前由当班负责人复核尚未处理的工单。",
+      "source": "模拟文件 S-02",
+      "locator": "第 2 节，第 1 项",
+      "author": "服务流程编辑",
+      "owner": "服务负责人",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "服务小组新收到的一般工单",
+      "basis": "从工单进入工作队列到首次人工回复，按工作时间计算",
+      "state": "current",
+      "base": 1
+    }
+  ],
+  [
+    "service",
+    {
+      "id": "proposal",
+      "topic": "first-reply",
+      "title": "例会上的首次回复提议",
+      "category": "meeting",
+      "summary": "有人建议首次回复缩短到 1 个小时，尚未形成决定",
+      "body": "有人建议首次回复缩短到 1 个小时，尚未形成决定。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 M-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "服务流程编辑",
+      "owner": "会议记录员",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "服务小组新收到的一般工单",
+      "basis": "讨论意见，提议人未定义工作时段",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "service",
+    {
+      "id": "outdated",
+      "topic": "old-process",
+      "title": "旧工单转接步骤",
+      "category": "method",
+      "summary": "旧渠道处理方式",
+      "body": "旧渠道处理方式。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 S-old",
+      "locator": "第 2 节，第 1 项",
+      "author": "服务流程编辑",
+      "owner": "服务负责人",
+      "verified": "2026-09-01",
+      "effective": "2026-09-01",
+      "due": "2026-10-31",
+      "coverage": "服务小组新收到的一般工单",
+      "basis": "从工单进入工作队列到首次人工回复，按工作时间计算",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "service",
+    {
+      "id": "routing",
+      "topic": "routing",
+      "title": "工单升级路径",
+      "category": "method",
+      "summary": "缺少订单编号时，先请提交人从已授权渠道补充，再转对应值班组",
+      "body": "1. 核对是否有工单号。2. 缺字段就退回原授权渠道。3. 交当班责任角色并记录回执。不能从公开评论收集个人信息。",
+      "source": "模拟文件 S-04",
+      "locator": "第 2 节，第 1 项",
+      "author": "服务流程编辑",
+      "owner": "服务负责人",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "服务小组新收到的一般工单",
+      "basis": "仅适用于一般服务问题",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "sales",
+    {
+      "id": "discount",
+      "topic": "quotation",
+      "title": "报价复核",
+      "category": "decision",
+      "summary": "特殊报价须经业务负责人核对",
+      "body": "特殊报价须经业务负责人核对。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 B-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "销售编辑",
+      "owner": "销售负责人",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "销售部门",
+      "basis": "本次报价审批演练",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "launch",
+    {
+      "id": "pilot",
+      "topic": "first-reply",
+      "title": "试点项目首次回复目标",
+      "category": "project",
+      "summary": "限试点邀请工单，首次回复目标为 2 个工作小时",
+      "body": "限试点邀请工单，首次回复目标为 2 个工作小时。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 P-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "试点编辑",
+      "owner": "试点负责人",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "仅试点项目的邀请工单",
+      "basis": "受理后首次人工回复，试点窗口单独统计",
+      "state": "current",
+      "base": 0
+    }
+  ],
+  [
+    "library",
+    {
+      "id": "memo",
+      "topic": "first-reply",
+      "title": "外部案例中的首次回复",
+      "category": "method",
+      "summary": "一篇外部案例提到首次回复 30 分钟",
+      "body": "一篇外部案例提到首次回复 30 分钟。仅供虚构工作区演练，查原文时按来源代号回读。",
+      "source": "模拟文件 R-01",
+      "locator": "第 2 节，第 1 项",
+      "author": "投稿人",
+      "owner": "资料专员",
+      "verified": "2026-12-10",
+      "effective": "2026-12-10",
+      "due": "2027-03-31",
+      "coverage": "虚构的外部参考",
+      "basis": "原文未说明工作时段",
+      "state": "current",
+      "base": 0
+    }
+  ]
+]
